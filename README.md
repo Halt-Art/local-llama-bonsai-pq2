@@ -84,7 +84,7 @@ curl http://localhost:11435/api/tags
 Verify the flags the server actually received:
 
 ```
-docker exec llama-server-pq2 sh -c "tr '\\\\0' '\\\\n' < /proc/1/cmdline"
+docker exec llama-server-pq2 sh -c "tr '\0' '\n' < /proc/1/cmdline"
 ```
 
 Watch logs in real time:
