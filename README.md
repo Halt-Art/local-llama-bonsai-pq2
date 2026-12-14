@@ -103,7 +103,7 @@ docker compose -f docker-compose-pq2.yml up -d
 ## 🧠 Agent Harness Compatibility
 
 * ✅ Validated in multi-hour agentic sessions with  **Goose** — MCP extensions, long agent loops, context compression, skill library
-* ✅ **Any OpenAI-compatible client** (`/v1/chat/completions`), but first remove the five Goose-only keys below
+* ✅ **Any OpenAI-compatible client** (`http://127.0.0.1:8080/v1`), but first remove the five Goose-only keys below
 
 **Important:** your agent harness must trigger context compression before the window fills. Tested thresholds: 65% of `CTX\\\_SIZE` (42598 tokens at 65,536).
 ```
